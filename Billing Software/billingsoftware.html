@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Billing Software</title>
+    <link rel="stylesheet" href="billingsoftware.css">
+    <script src="billingsoftware.js" defer></script>
+</head>
+<body>
+    <main>
+        <div class="one">
+            <h2>Billing Software</h2>
+                <div class="three">
+                    <div class="two">
+                        <div class="addproduct">
+                            <h3>Add product</h3>
+                            <input type="text" placeholder="Product Name">
+                            <input type="number" placeholder="Price">
+                            <br>
+                            <input type="number" placeholder="Available Qty">
+                            <button>Add</button>
+                        </div>
+                        <div class="searchproduct">
+                            <h3>Search Product</h3>
+                            <input type="text" placeholder="Type product name...">
+                            <table border="">
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Price</th>
+                                    <th>Qty</th>
+                                    <th>Add</th>
+                                    <th>Del</th>
+                                </tr>
+                            </table>
+                        </div>
+                    </div>
+                    <div class="bill">
+                        <h3>Bill</h3>
+                        <table border="l">
+                            <tr>
+                                <th>Name</th>
+                                <th>Qty</th>
+                                <th>Amount</th>
+                            </tr>
+                        </table>
+                        <h4>Subtotal:$0</h4>
+                        <h4>GST(18%):$0</h4>
+                        <h4>Total:$0</h4>
+                    </div>
+                </div>
+        </div>
+    </main>
+</body>
+</html>

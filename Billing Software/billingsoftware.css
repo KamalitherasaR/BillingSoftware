@@ -1,0 +1,66 @@
+*{
+    padding: 0%;
+    box-sizing: border-box;
+    margin: 0%;
+}
+body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(255, 255, 255);   
+}
+main{
+    margin-top: 30px;
+    padding-top: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(63, 58, 63);
+    padding-bottom: 50px;
+}
+h2{ 
+    text-align: center;
+    color: rgb(0, 204, 255);
+}
+h3{   
+    padding-bottom: 10px;
+}
+h4{
+    padding-top: 20px;
+}
+.three{
+    margin-top: 20px;
+    display: flex;
+    gap: 30px;   
+}
+.two{
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(164, 216, 236);
+}
+.addproduct{
+    margin-top: 20px;   
+}
+.searchproduct{
+    margin-top: 20px;
+}
+.bill{
+    padding: 10px;
+    background-color: rgb(164, 216, 236);
+    border-radius: 10px;
+}
+table{
+    padding-top: 10px;
+    border: none;
+}
+input{
+    padding: 10px;
+    border: none;    
+}
+button{
+    height: 30px;
+    width: 40px;
+    color: rgb(7, 96, 99);
+    background-color: rgb(198, 207, 248);
+    border-radius: 10px;
+    border-color: rgb(164, 232, 241);
+}
